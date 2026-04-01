@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595b55c5406e775449ee56588b9f80df, type: 3}
+  m_Name: ConstructionEcoleSanteMilitaire
+  m_EditorClassIdentifier: 
+  title: "Construction de l\u2019\xE9cole de sant\xE9 militaire"
+  preview: {fileID: -342085744, guid: 94075ab98114b25449942be2d43c8c16, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  description: "En 1857.\nPar Charles Winter.\nCabinet des Estampes et des dessins\nPhoto
+    : @Mathieu Bertola, Mus\xE9es de Strasbourg\n\r\nVue de la place du ch\xE2teau
+    actuelle, vers le march\xE9 aux cerises ras\xE9 pour laisser place \xE0 la future
+    \xE9cole de sant\xE9 militaire. Quelques maisons restent d\xE9bout sur la droite
+    de la photographie."

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595b55c5406e775449ee56588b9f80df, type: 3}
+  m_Name: RougeOrange_Ceramiques
+  m_EditorClassIdentifier: 
+  title: "C\xE9ramiques en sigill\xE9e"
+  preview: {fileID: -1465615985, guid: 94075ab98114b25449942be2d43c8c16, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  description: "\xC9poque romaine\r\nD\xE9couvert \xE0 Koenigshoffen\r\nMus\xE9e
+    Arch\xE9ologique \n\n@Mus\xE9es de la Ville de Strasbourg, Mathieu Bertola\r\n\nC\xE9ramique
+    de couleur rouge-orang\xE9e appel\xE9e \u201Csigill\xE9e\u201D. Cette c\xE9ramique
+    est d\u2019une bonne qualit\xE9 et on y retrouve souvent des d\xE9cores moul\xE9s
+    ou peints. Ici, il s\u2019agit de c\xE9ramiques en forme de plats d\xE9couvertes
+    \xE0 Koenighsoffen. \r"

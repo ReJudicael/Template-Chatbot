@@ -1,0 +1,295 @@
+{
+  "items": [
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Okey, on va vérifier ça \uD83D\uDE0F"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "1. Quel est l'hyme de ta vie ? "
+      },
+      "options":[
+        {
+          "localizedText": {
+            "fr": "\"Le fou se croit sage et le sage se reconnaît fou \" - Genre tout est une question de perspective."
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "\"Le fou se croit sage et le sage se reconnaît fou \" - Genre tout est une question de perspective."
+              },
+              "variables" :[
+                { "shakespeare": "shakespeare + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "\"On a toujours assez de temps lorsqu’on l’emploi bien\" - Genre la vie est une question de choix. "
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "\"On a toujours assez de temps lorsqu’on l’emploi bien\" - Genre la vie est une question de choix. "
+              },
+              "variables" :[
+                { "goethe": "goethe + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "\"Il faut manger pour vivre et non pas vivre pour manger\" - Genre la vie est une question d'objectif."
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "\"Il faut manger pour vivre et non pas vivre pour manger\" - Genre la vie est une question d'objectif."
+              },
+              "variables" :[
+                { "moliere": "moliere + 1" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ok, t'as répondu bien vite dis donc !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Je ne vais tirer aucune conclusion"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "2. Niveau relations amoureuses, t'es plutôt :"
+      },
+      "options":[
+        {
+          "localizedText": {
+            "fr": "Sûr de toi, pour toi c’est easy comme game"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Sûr de moi, pour moi c’est easy comme game"
+              },
+              "variables" :[
+                { "moliere": "moliere + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Plutôt du genre à choisir la seule personne totalement inaccessible"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Plutôt du genre à choisir la seule personne totalement inaccessible"
+              },
+              "variables" :[
+                { "shakespeare": "shakespeare + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Prêt·e à tout sacrifier, même ton âme, pour arriver à tes fins"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Prêt·e à tout sacrifier, même mon âme, pour arriver à mes fins"
+              },
+              "variables": [
+                { "goethe": "goethe + 1" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ah, là j'en apprends sur toi <3"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "3. Toi t'es plutôt du genre à : "
+      },
+      "options":[
+        {
+          "localizedText": {
+            "fr": "T'inventer des histoires quitte à ce que ce soit WTF"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "M'inventer des histoires quitte à ce que ce soit WTF"
+              },
+              "variables": [
+                { "goethe": "goethe + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Créer du drama histoire de mettre un peu de sel"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Créer du drama histoire de mettre un peu de sel"
+              },
+              "variables": [
+                { "shakespeare": "shakespeare + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Tout prendre avec le sourire et de la légèreté"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Tout prendre avec le sourire et de la légèreté"
+              },
+              "variables": [
+                { "moliere": "moliere + 1" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "C'est tout toi ça !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "4. Si tu devais te marier avec quelqu'un ce serait"
+      },
+      "options":[
+        {
+          "localizedText": {
+            "fr": "Un·e poête dont le coeur est plus coulant qu'un munster jeune"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Un·e poête dont le coeur est plus coulant qu'un munster jeune"
+              },
+              "variables": [
+                { "shakespeare": "shakespeare + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Un·e vieux·vieille mais pas du touuuuut pour son argent hein "
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Un·e vieux·vieille mais pas du touuuuut pour son argent hein "
+              },
+              "variables": [
+                { "goethe": "goethe + 1" }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Un·e BG qui entretient un peu trop bien ses cheveux"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Un·e BG qui entretient un peu trop bien ses cheveux"
+              },
+              "variables": [
+                { "moliere": "moliere + 1" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Tu serai fan de :"
+      }
+    },
+    {
+      "condition_skip": "goethe >= shakespeare && goethe >= moliere",
+      "author": "camille",
+      "localizedText": {
+        "fr": "1. Goethe et en particulier Faust : l'histoire d'un gars qui accepte de vendre son âme au diable pour réussir à pécho une fille. Évidemment, jamais ça peut bien se finir cette histoire."
+      },
+      "targetID": "End"
+    },
+    {
+      "condition_skip": "moliere >= shakespeare && moliere >= goethe",
+      "author": "camille",
+      "localizedText": {
+        "fr": "2. Molière avec Dom Juan : l'histoire d'un gars qui a sans doute des choses à régler avec sa maman. En attendant, il enchaine les meufs quitte à pas les respecter : ghosting, tromperie et meurtre en série sont au programme."
+      },
+      "targetID": "End"
+    },
+    {
+      "condition_skip": "shakespeare >= goethe && shakespeare >= moliere",
+      "author": "camille",
+      "localizedText": {
+        "fr": "3. Shakespeare avec Romeo et Juliette : l'histoire d'un gars à qui on dit \"pas celle là\" (c'était une autre époque) et qui, du coup, peut pas s'empêcher d'y aller. Heureusement que la fille est finalement d'accord !"
+      },
+      "targetID": "End"
+    },
+    {
+      "ID": "End",
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ceci est la fin"
+      }
+    }
+  ]
+}

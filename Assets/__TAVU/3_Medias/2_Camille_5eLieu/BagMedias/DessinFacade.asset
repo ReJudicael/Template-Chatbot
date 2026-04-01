@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595b55c5406e775449ee56588b9f80df, type: 3}
+  m_Name: DessinFacade
+  m_EditorClassIdentifier: 
+  title: "Dessin de la partie centrale de la fa\xE7ade"
+  preview: {fileID: 1116019013, guid: efbf169f615a96647aa5b6c08131a699, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  description: "XIIIe si\xE8cle\r\nH = 410 cm x L = 56 ?\nErwin Von Steinbar\r\nMus\xE9e
+    de l\u2019\u0152uvre-Notre-Dame"

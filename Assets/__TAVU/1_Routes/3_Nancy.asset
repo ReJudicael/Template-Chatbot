@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e648d251a8e6ee443929c326fe7577d0, type: 3}
+  m_Name: 3_Nancy
+  m_EditorClassIdentifier: 
+  character: {fileID: 11400000, guid: ebbe8a6b3bc23154f82704e98a66fd00, type: 2}
+  chatAsset: {fileID: 4900000, guid: e7a2fb56e429a1c4facd1cdc5502f464, type: 3}
+  theme: Le Nancy Secret
+  by: OT Nancy
+  url: 
+  location:
+    Latitude: 48.6937223
+    Longitude: 6.1834097
+  medias: []
+  navigations: []
+  variables:
+    content:
+    - name: shakespeare
+      value: 0
+      defaultValue: 321

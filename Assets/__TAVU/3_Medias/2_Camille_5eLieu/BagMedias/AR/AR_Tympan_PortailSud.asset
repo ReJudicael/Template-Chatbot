@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdfc84b860efcf348a6dba9f179df858, type: 3}
+  m_Name: AR_Tympan_PortailSud
+  m_EditorClassIdentifier: 
+  title: Tympan du portail sud
+  preview: {fileID: -790120152, guid: 94075ab98114b25449942be2d43c8c16, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  prefab3D: {fileID: 391921334671659486, guid: 696bc632873083e40a7d766cca0b8f6a, type: 3}

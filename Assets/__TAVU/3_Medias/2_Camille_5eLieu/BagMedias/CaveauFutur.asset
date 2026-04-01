@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595b55c5406e775449ee56588b9f80df, type: 3}
+  m_Name: CaveauFutur
+  m_EditorClassIdentifier: 
+  title: Vue du caveau du futur
+  preview: {fileID: 301717606, guid: efbf169f615a96647aa5b6c08131a699, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  description: "Le 23 septembre 1995, la Ville de Strasbourg a scell\xE9 cette plaque
+    sur une cavit\xE9 afin d\u2019en conserver le contenu pour le futur. Elle ne
+    doit \xEAtre rouverte que le 23 septembre de l\u2019an 3790 apr\xE8s J\xE9sus-Christ.\n\nId\xE9e
+    de Raymond Weidelich et Lydia Jacob"

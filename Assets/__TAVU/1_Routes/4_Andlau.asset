@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e648d251a8e6ee443929c326fe7577d0, type: 3}
+  m_Name: 4_Andlau
+  m_EditorClassIdentifier: 
+  character: {fileID: 11400000, guid: 8698618c2acec654dba2c4d125cbf3f5, type: 2}
+  chatAsset: {fileID: 0}
+  theme: Direction La Seigneurie
+  by: OT Andlau
+  url: 
+  location:
+    Latitude: 48.3865215
+    Longitude: 7.4177354
+  medias: []
+  navigations: []
+  variables:
+    variables:
+    - name: navigation
+      value: 1
+      defaultValue: 0

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31a53d8bfeea4ce46b54e783ad839229, type: 3}
+  m_Name: MarcheElephants
+  m_EditorClassIdentifier: 
+  framesPerSecond: 10
+  frames:
+  - {fileID: -519676907, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -252146156, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1662634624, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -1251189644, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1723629783, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1270212544, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1728778587, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 232412326, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -40731344, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -265797202, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -2003012432, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1232702230, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -1589662182, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 89632658, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -10245152, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 539477542, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 762897200, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -780159504, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -339702514, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -1175322064, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1295735748, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 2028990928, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 923694662, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -19915979, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1959443423, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 280358159, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -1662517850, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: -1472772107, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 31053949, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1322981301, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 2070080493, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 105287558, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 1244233280, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 825203205, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}
+  - {fileID: 340913503, guid: b15909b83dd41bc418945a507cf89f4e, type: 3}

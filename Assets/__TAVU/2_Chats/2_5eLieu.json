@@ -1,0 +1,3608 @@
+{
+  "items": [
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "✌️ Bienvenido Amigo !",
+        "en": "✌️ Welcome my friend!",
+        "de": "✌️ Willkommen, mein Freund!"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Moi c'est Camille,\nGuide officiel·le du 5e Lieu !",
+        "en": "My name is Camille, official guide of the 5th Place!",
+        "de": "Ich bin Camille, offizieller Guide des 5. Orts!"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ah, le 5e Lieu ? C'est un endroit qui te permet de comprendre comment Strasbourg est devenue ... Strasbourg 🌟",
+        "en": "Oh, the 5th Place? It's a place that allows you to understand how Strasbourg became... Strasbourg 🌟",
+        "de": "Oh, der 5. Ort? Es ist ein Ort, an dem man verstehen kann, wie Straßburg zu Straßburg wurde... 🌟"
+      },
+      "attachment": {
+        "BagMedia": "Logo_5eLieu"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Je place cette première image dans ton sac à dos et dès qu'il y en a une nouvelle, hop, je l'ajoute aussi ! Kado \uD83C\uDF81",
+        "en": "I'm putting this first image in your backpack and as soon as there's a new one, I'll add it too! Kado \uD83C\uDF81",
+        "de": "Ich lege dieses erste Bild in deinen Rucksack und sobald es ein neues gibt, füge ich es hinzu! Kado \uD83C\uDF81"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Merci ! Avant d'oublier : je te passe le \"BIEN TAVU\" de TOMI !",
+            "en": "Thanks! Before I forget: TOMI says \"BIEN TAVU\" to you!",
+            "de": "Danke! Bevor ich es vergesse: TOMI sagt \"BIEN TAVU\" zu dir!"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Merci ! Avant d'oublier : je te passe le \"BIEN TAVU\" de TOMI !",
+                "en": "Thanks! Before I forget: TOMI says \"BIEN TAVU\" to you!",
+                "de": "Danke! Bevor ich es vergesse: TOMI sagt \"BIEN TAVU\" zu dir!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Oh ! Lourd, merci !",
+        "en": "Wow! Heavy, thank you!",
+        "de": "Wow! Schwer, danke!"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Bon alors, on fait d'abord connaissance ou on part directement vers notre visite ?",
+        "en": "So, do we get to know each other first or head straight to our tour?",
+        "de": "Also, lernen wir uns zuerst kennen oder gehen wir direkt zu unserer Tour?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "❤ Parle-moi de toi Camille",
+            "en": "❤ Tell me about yourself, Camille",
+            "de": "❤ Erzähl mir von dir, Camille"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "❤ Parle-moi de toi Camille",
+                "en": "❤ Tell me about yourself, Camille",
+                "de": "❤ Erzähl mir von dir, Camille"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "🤔 On va où et on parle de quoi ?",
+            "en": "🤔 Where are we going and what are we going to talk about?",
+            "de": "🤔 Wohin gehen wir und worüber werden wir sprechen?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🤔 On va où et on parle de quoi ?",
+                "en": "🤔 Where are we going and what are we going to talk about?",
+                "de": "🤔 Wohin gehen wir und worüber werden wir sprechen?"
+              },
+              "targetID": "$1"
+            },
+            {
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "⏩  On y va direct'",
+            "en": "⏩ Let's go straight",
+            "de": "⏩ Lass uns direkt loslegen"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "⏩  On y va direct'",
+                "en": "⏩ Let's go straight",
+                "de": "⏩ Lass uns direkt loslegen"
+              },
+              "targetID": "$3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Alors, mes deux sujets préférés, c'est 1️⃣ les trucs culturels et 2️⃣ l'Histoire !",
+        "en": "So, my two favorite subjects are 1️⃣ cultural stuff and 2️⃣ History!",
+        "de": "Also, meine beiden Lieblingsthemen sind 1️⃣ kulturelle Sachen und 2️⃣ Geschichte!"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "1️⃣ Donne moi 3 références culturelles",
+            "en": "1️⃣ Give me 3 cultural references",
+            "de": "1️⃣ Gib mir 3 kulturelle Referenzen"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "1️⃣ Donne moi 3 références culturelles",
+                "en": "1️⃣ Give me 3 cultural references",
+                "de": "1️⃣ Gib mir 3 kulturelle Referenzen"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "2️⃣ Merlin, Arthur, tout ça",
+            "en": "2️⃣ Merlin, Arthur, all that",
+            "de": "2️⃣ Merlin, Arthur, und so weiter"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "2️⃣ Merlin, Arthur, tout ça",
+                "en": "2️⃣ Merlin, Arthur, all that",
+                "de": "2️⃣ Merlin, Arthur, und so weiter"
+              },
+              "targetID": "$5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "1. 🎮 Assassin's Creed. Unity, évidemment. Paris au 18e siècle pendant la Révolution : J'.A.D.O.R.E 🤩",
+        "en": "1. 🎮 Assassin's Creed: Unity, obviously. Paris in the 18th century during the Revolution: L.O.V.E. it 🤩",
+        "de": "1. 🎮 Assassin's Creed. Unity, natürlich. Paris im 18. Jahrhundert während der Revolution: Ich. L.I.E.B.E. es 🤩"
+      },
+      "attachment": {
+        "BagMedia": "Affiche_AC_Unity"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "2. 🎥 La série \"The Man On The High Castle\", pour l'imagination d'un monde si différent lorsqu'on change un élément de l'histoire.",
+        "en": "2. 🎥 The series \"The Man On The High Castle\", for the imagination of a world so different when one element of history is changed.",
+        "de": "2. 🎥 Die Serie \"The Man On The High Castle\", für die Vorstellungskraft einer Welt, die sich so sehr unterscheidet, wenn ein Element der Geschichte geändert wird."
+      },
+      "attachment": {
+        "BagMedia": "TheManInTheHighCastle_Amazon"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "3. 📗 Le livre de Claude Gauvard \"La France au Moyen Âge\", la référence absolue ! C'est un peu comme ceux qui disent avoir lu Le Hobbit de Tolkien : des abuseurs.",
+        "en": "3. 📗 The book by Claude Gauvard \"La France au Moyen Âge\", the absolute reference! It's a bit like those who say they have read Tolkien's The Hobbit: abusers.",
+        "de": "3. 📗 Das Buch von Claude Gauvard \"La France au Moyen Âge\", die absolute Referenz! Es ist ein bisschen wie bei denen, die sagen, dass sie Tolkiens Der Hobbit gelesen haben: Missbraucher."
+      },
+      "attachment": {
+        "BagMedia": "LaFranceAuMoyenAge_ClaudeGauvard"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ça te suffit, on avance ? ⏩",
+        "en": "Is that enough for you, shall we move on? ⏩",
+        "de": "Reicht dir das, gehen wir weiter? ⏩"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "C'est bon je t'ai cerné·e, NEXT ⏩",
+            "en": "Got it, NEXT ⏩",
+            "de": "Alles klar, WEITER ⏩"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "C'est bon je t'ai cerné·e, NEXT ⏩",
+                "en": "Got it, NEXT ⏩",
+                "de": "Alles klar, WEITER ⏩"
+              },
+              "targetID": "$5"
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Parle moi \"Histoire\" 😇",
+            "en": "Tell me about \"History\" 😇",
+            "de": "Erzähl mir von \"Geschichte\" 😇"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Parle moi \"Histoire\" 😇",
+                "en": "Tell me about \"History\" 😇",
+                "de": "Erzähl mir von \"Geschichte\" 😇"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": "$5",
+      "author": "camille",
+      "localizedText": {
+        "fr": "Bon alors, en fait c'est surtout un grand rêve pour moi l'histoire ! 🥰",
+        "en": "So, in fact, history is mainly a big dream for me! 🥰",
+        "ge": "Also, eigentlich ist Geschichte für mich hauptsächlich ein großer Traum! 🥰"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "D'ailleurs, 🧞 si je pouvais avoir un seul pouvoir magique, ce serait ...",
+        "en": "By the way, 🧞 if I could have only one magical power, it would be ...",
+        "ge": "Übrigens, 🧞 wenn ich nur eine magische Kraft hätte, wäre es ..."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "🌟 Le voyage dans le passé !\nJuste pour voir quelques petites secondes comment c'était avant.\nTROP BIEN 🤩 ",
+        "en": "🌟 Time travel!\nJust to see how it was before for a few seconds.\nSO COOL 🤩",
+        "ge": "🌟 Zeitreise!\nNur um für ein paar Sekunden zu sehen, wie es früher war.\nSO TOLL 🤩"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Toi, ça serait quoi ton pouvoir ? 🤔",
+        "en": "What about you, what would be your power? 🤔",
+        "ge": "Und was wäre deine Kraft? 🤔"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Voyager dans le temps 🌟",
+            "en": "Time travel 🌟",
+            "ge": "Zeitreise 🌟"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Voyager dans le temps 🌟",
+                "en": "Time travel 🌟",
+                "ge": "Zeitreise 🌟"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Parler aux âmes 👤",
+            "en": "Talk to souls 👤",
+            "ge": "Mit Seelen sprechen 👤"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Parler aux âmes 👤",
+                "en": "Talk to souls 👤",
+                "ge": "Mit Seelen sprechen 👤"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Voir l'avenir des gens 👁️"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Voir l'avenir des gens 👁️"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Parfait ça ! On est ultra compatibles 💘"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "On est des alter ego ☺️"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ainsi soit-il ! C'est parti pour la visite ! ⏩ ⏩ ⏩"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Pour infos, si tu cliques sur l'entête de discussion tu retrouves toutes les infos du parcours 👆"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "hoplà, on continue ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "😊 Ok c'est tout bon pour moi : c'est PARTI ! "
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "😊 Ok c'est tout bon pour moi : c'est PARTI ! "
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ID": "$1",
+      "author": "camille",
+      "localizedText": {
+        "fr": "Alors je t'explique : tout le jeu d'aujourd'hui va être de faire travailler ton imagination...  👁️👁️"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "D'un côté, 🔙 on va voir comment était la place du Château dans le passé !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "D'un autre côté, je vais aussi te donner les clés de ce qu'on y fait aujourd'hui"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "💁 Ça va durer environ 45 minutes si je suis pas trop bavard·e et on va marcher environ 200m : easy ✌️"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "SimplyMedia": "Course"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "J'ai décidé d'appeler cette visite ..."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "\"À la place du château ?\" !"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Je valide le jeu de mots ✌️"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Je valide le jeu de mots ✌️"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Magicien·ne des mots 🧙"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Magicien·ne des mots 🧙"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Ça va être long ... 😒"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Ça va être long ... 😒"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Oui, je sais merci ! 😎\nC'est mon métier, c'est normal."
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "SimplyMedia": "Camille_Explain"
+      }
+    },
+    {
+      "ID": "$3",
+      "author": "camille",
+      "localizedText": {
+        "fr": "Allez, GO ! RDV devant la maquette de la Cathédrale. Clique ici :👇"
+      },
+      "attachment": {
+        "Navigation": "GoToMaquetteCathedrale"
+      }
+    },
+    {
+      "author": "me",
+      "localizedText": {
+        "fr": "Je suis arrivé·e"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "TAVU ? C'est la cathédrale Notre-Dame … C'est la \"Môman\" de tous les Strasbourgeois !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Elle est belle ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Oui chef·fe"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Oui chef·fe"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "👀 Regarde sur la maquette en bronze : la cathédrale a une grande tour unique à l'avant : la flèche."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "☝️ Première info : la date officielle qu'on a retenue pour le tout début de sa construction c'est 1015 ! ..."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Elle est considérée comme achevée en 1439 ... soit ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "250 ans seulement !!"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "250 ans seulement !!"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "424 ans, tranquillement !"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "424 ans, tranquillement !"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Je suis pas prof de maths"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Je suis pas prof de maths"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "SimplyMedia": "LeonardoApplause"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "424 ans de construction ! Bravo Einstein !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et j'imagine que t'as remarqué qu'il lui manque un truc à cette cathédrale ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Il manque une autre tour ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Il manque une autre tour ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Exactement ! 💚"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Elle manque de couleur : trop rose ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Elle manque de couleur : trop rose ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "C'est vrai, mais c'est du grès ... c'est normal 🙄"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Il manque quelques néons tuning ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Il manque quelques néons tuning ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Wouah : je m'y attendais pas 🙃"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Elle a UNE seule flèche bien sûr ! ☝️"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et la cathédrale n'en a qu'une seule mais la question à mille balles c'est :"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "POURQUOI une seule et pas deux comme les autres ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Ça n'allait pas tenir ? 💔"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Ça n'allait pas tenir ? 💔"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "La mode des 2 tours était dépassée ?🥀"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "La mode des 2 tours était dépassée ?🥀"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Manque de cash ? 💵"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Manque de cash ? 💵"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "T'as tout à fait raison et en fait, il y a un peu de tout ça : le gothique c'est tellement yesterday ; ça coûte cher et il y avait un problème de stabilité."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Bon assez parlé de trucs que tout le monde sait.\n🤜 Et si je t'apprenais vraiment un truc ouf ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "OK feu ⏩⏩⏩"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "OK feu ⏩⏩⏩"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Allez, GO ! Devant \"la double porte\" 👇"
+      },
+      "attachment": {
+        "Navigation": "GoToDoublePorte"
+      }
+    },
+    {
+      "author": "me",
+      "localizedText": {
+        "fr": "Je suis arrivé·e"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "📍 Et voilà, déjà arrivé·e ! Elles sont pas belles ces deux portes ?"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "SimplyMedia": "Camille_Thinking"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "J'imagine que tu te demandes \"mais pourquoi tu m'emmènes ici et pas devant la cathédrale ?\""
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Mais pourquoi tu m'emmènes ici et pas devant la cathédrale ? 🤔"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Mais pourquoi tu m'emmènes ici et pas devant la cathédrale ? 🤔"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "SimplyMedia": "Camille_Disappointed"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et si je te disais qu'en fait \"Môman\" était colorée ... ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Comment tu sais, déjà ? 🙄"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Comment tu sais, déjà ? 🙄"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Bonne question, j'aime ça : +1 pour toi !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Il y a quelques années, cette façade a été restaurée : on a nettoyé, réparé, complété ce que le temps avait dégradé."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "C'est à ce moment là qu'on a remarqué et étudié les restes de couleurs 🧐"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "🤷 Mais alors TOUT était en couleurs ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🤷 Mais alors TOUT était en couleurs ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "POH ! 2ème bonne question ! C'est bien jeune Padawan 👏👏👏"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "🤓 Scientifiquement, on ne peut pas répondre à ta question : les études n'ont pas permis de retrouver des restes partout."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "LA RÈGLE D'OR c'est de dire \"on ne sait pas\" 🤷‍♀️"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "La question c'est \"pourquoi on a pas trouvé de restes ?\""
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "🎨 Ce n'était pas peint ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🎨 Ce n'était pas peint ?"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "🌧 À cause de la pluie et de la pollution ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🌧 À cause de la pluie et de la pollution ?"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "⚒ Ça a été effacé ? "
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "⚒ Ça a été effacé ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Les trois à la fois mon capitaine ! 🧑‍🏫"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "1️⃣ Il y a eu des campagnes de nettoyage des peintures il y a 150 ans."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "2️⃣ La pluie et la pollution ont pu effacer des peintures"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "3️⃣ Et si ça se trouve, ça n'a jamais été peint !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Mais les analyses ont quand même permis de replacer quelques couleurs."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Tu veux voir un exemple ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "😍 GRAVE !"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "😍 GRAVE !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ok, on va donc utiliser une technologie qui nécessite ton appareil photo 📷"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Je te demanderai l'accès !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Tu vois les deux portes ? Juste au dessus il y a deux scènes sculptées dans des pierres arrondies"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "On appelle ces pierres des tympans"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Regarde attentivement celle de droite et ensuite clique ici 👇"
+              }
+            },
+            {
+              "author": "camille",
+              "attachment": {
+                "BagMedia": "AR_Tympan_PortailSud"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "On appelle cette technologie de la \"réalité augmentée\" 🤩"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "En cliquant sur ce bouton tu peux voir l'œuvre colorée tel qu'on pourrait l'imaginer"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Petit détail : tu vois que certains éléments ne sont pas peints ? Ils sont de la même couleur que le grès : rose."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "C'est parce que les scientifiques n'ont pas retrouvé de couleur."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Et on revient à LA RÈGLE D'OR ! ☝️"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Si on ne sait pas, on n'invente pas, on ne met rien."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Mais, c'était peut-être quand même coloré en vrai ? "
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Mais, c'était peut-être quand même coloré en vrai ? "
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Exactement"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Bon, maintenant la question à 1000 points ..."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Pourquoi ? Pourquoi c'était peint ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "✨ Parce que c'est plus classe ?"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "✨ Parce que c'est plus classe ?"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Non 😑 c'est pas plus ou moins classe"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "🔎 Parce que c'est plus visible ?"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "🔎 Parce que c'est plus visible ?"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Yes 😍 Bien joué !"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "⛏️ Parce que c'est mal sculpté ?"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "⛏️ Parce que c'est mal sculpté ?"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Non ☝️ le style, c'est une histoire de goût !"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "On parle d'une époque où les gens ne savaient pas souvent lire 📖"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Du coup, on montrait des BagMedias liées aux histoires qu'on voulait raconter. 🖼"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ici, c'est une histoire de la Bible : le couronnement de la Vierge par son fils, Jésus 😇"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🧐 TAVU, quand on met l'œuvre sur la cathédrale, on se rend compte qu'on ne voit pas bien si tout est rose."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Donc on peignait les sculptures pour qu'on puisse mieux les voir depuis le sol !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Logique !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🎁 Allez hop, je glisse la 3D dans ton sac à dos : tu pourras la rouvrir à la maison."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Prêt·e pour passer à la suite ? ⏩"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "⏩ Prêt·e"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "⏩ Prêt·e"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "📣 Maintenant, rendez-vous au Musée de l'Œuvre Notre Dame. Suivez l'guide !"
+      },
+      "attachment": {
+        "Navigation": "GoToMuseeNotreDame"
+      }
+    },
+    {
+      "author": "me",
+      "localizedText": {
+        "fr": "Je suis arrivé·e"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Thop ! Besoin d'un coup à boire 💦 ? De toilettes ? Tout va bien 💨 ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "J'ai SOIF 💦 "
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "J'ai SOIF 💦 "
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Eh bien il faut boire."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Mais j'y arrive pas !"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Mais j'y arrive pas !"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Eh bien il faut se forcer 😜"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "😂 Je rigole ! Il y a des toilettes sur ta droite, juste devant le 5e Lieu."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Je trouve pas, montre moi !"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Je trouve pas, montre moi !"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "https://goo.gl/maps/ZBdMYyKJVK8igKtW6"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "Merci c'est bon : GO ⏩"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Merci c'est bon : GO ⏩"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Tout va bien : GO ⏩"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Tout va bien : GO ⏩"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "source": "SimplyMedia",
+        "name": "Camille_Happy"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "💁‍♀️ Voici donc le Musée de l'Œuvre Notre Dame. "
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "C'est l'un des 11 musées de la ville de Strasbourg !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Si tu rentres, tu vas retrouver des sculptures 🦿 et des plans d'architecture 📃 qui proviennent de la cathédrale."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et puis il y des peintures … 😏"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Tu veux voir ma préférée ? 😍"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Avec plaisir Camille 😊"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Avec plaisir Camille 😊"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Yeuh ! 💙"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "ET VOICI ... \"Les Amants Trépassés\" 💀💀💀"
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "AmantsTrepasses"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "😅 Mais ce qui me plait le plus dans ce tableau, c'est pas le côté glauque de la mort …"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "C'est qu'il a un secret ! 🤐🤐🤐"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "🤫 À l'origine, c'était une peinture cachée : elle était à l'arrière d'un autre tableau qui existe toujours aujourd'hui."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "\"Le couple de Fiancés\" qui se trouve à Cleveland (USA) aujourd'hui."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Tu veux voir ??? 😀"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "👀 Montre les amants !"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "👀 Montre les amants !"
+              }
+            },
+            {
+              "ID": "$4",
+              "author": "camille",
+              "localizedText": {
+                "fr": "Grâce à moi, tu peux enfin voir les deux œuvres réunies comme le peintre le voulait."
+              },
+              "attachment": {
+                "source": "BagMedia",
+                "name": "AR_AmantsTrepasses"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "⤴ Recto … ⤵ Verso …\n🙂 Vie … 💀 Mort …"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🧐 Je pense que le peintre voulait montrer la fragilité de l'existence."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Une leçon d'humilité."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Les roseaux finissent, malgré les tempêtes, par mourir eux aussi. Jeune scarabée !"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "🎤 Comme 2Pac."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "🎤 Comme 2Pac."
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ce petit ange parti trop tôt 🤗"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Bref, je te mets ca dans ton sac, histoire que tu gardes un souvenir de l'expérience 💼"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "C'était cool hein ? La magie du numérique."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Bon, qu'est ce qu'on fait ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "🏰 Parle moi de l'architecture du bâtiment"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "🏰 Parle moi de l'architecture du bâtiment"
+                      },
+                      "targetID": "$2"
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "⏩ On passe à la suite"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "⏩ On passe à la suite"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "🏰 Parle moi plutôt de l'architecture du bâtiment "
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🏰 Parle moi plutôt de l'architecture du bâtiment "
+              }
+            },
+            {
+              "ID": "$2",
+              "author": "camille",
+              "localizedText": {
+                "fr": "Pas de problème ! Tu as raison, c'est toi le·la chef·fe."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Le bâtiment en lui-même est fait de deux parties : tu vas le remarquer tout de suite."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "TAVU la partie haute du mur, qui forme un triangle à cause des deux pans du toit ?"
+              }
+            },
+            {
+              "author": "camille",
+              "attachment": {
+                "source": "BagMedia",
+                "name": "FrontonGauche"
+              }
+            },
+            {
+              "author": "camille",
+              "attachment": {
+                "source": "BagMedia",
+                "name": "FrontonDroite"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "J'AIVU 🤓"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "J'AIVU 🤓"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "On appelle ça un mur \"pignon\"."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "☝️ La partie de gauche date de 1347 : pile l'année où la Peste Noire arrive à Marseille ! Mais ça n'a rien à voir."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Et ce pignon là est intéressant parce qu'il a des créneaux simples. C'est une construction de style gothique."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "✌️La partie droite est construite plus tard, en 1582."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Là aussi, tu vois un mur pignon. Mais les créneaux sont décorés de volutes, comme dans l'antiquité !"
+              }
+            },
+            {
+              "author": "camille",
+              "attachment": {
+                "source": "BagMedia",
+                "name": "Volutes_AndrewBell"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Les volutes c'est cette forme de décoration qui s'enroule en tourbillons comme ça. Tu vois ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "C'est un style qu'on appelle \"Renaissance\" parce qu'à l'époque on réutilise le style de l'antiquité grecque et romaine : la \"naissance\" de notre civilisation."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "⬅ Gauche : style gothique\n➡ Droite : style Renaissance. Easy !"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "⬅ Gauche : style gothique\n➡ Droite : style Renaissance. Easy !"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "PARFAIT 🤩"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Et à l'intérieur de tout ça sont rassemblées des collections assez fabuleuses."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Et notamment … les plans de la cathédrale 🙄"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Mais pas les plans d'aujourd'hui ! Ceux des tout débuts ! De Erwin de Steinbach, le premier architecte lui-même !"
+              }
+            },
+            {
+              "author": "camille",
+              "attachment": {
+                "source": "BagMedia",
+                "name": "DessinFacade"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Les plans ne sont visibles que 3h par semaine tellement ils sont fragiles."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Tente le coup hein ! Vas y, je t'attends là."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "👀 Montre les amants trépassés !"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "👀 Montre les amants trépassés !"
+                      },
+                      "targetID": "$4"
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "⏩ OK c'est bon, NEXT STEP"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "⏩ OK c'est bon, NEXT STEP"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "⏩  STOP & NEXT STEP"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "⏩  STOP & NEXT STEP"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Allez hop, c'est du propre ! Mes aïeux quelle époque …"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "UNE, DEUX, UNE, DEUX !"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "source": "SimplyMedia",
+        "name": "MarcheElephants"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "On va au Lycée Fustel-de-Coulanges !! "
+      },
+      "attachment": {
+        "source": "Navigation",
+        "name": "GoToFustel"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "hop, arrivé.e ! 🚀"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et si t'as compris la référence précédente c'est que t'as au moins 30 ans."
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "🙈 Tu te trompes Camille"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🙈 Tu te trompes Camille"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "🎯 Ça fait plusieurs années que j'ai 30 ans"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🎯 Ça fait plusieurs années que j'ai 30 ans"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Calmos, ici on ne collecte pas de données 😇 Encore moins grâce à un piège sournois comme celui-là."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Nous voici arrivé.es au lycée \"Fustel de Coulanges\" …"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "C'est un lycée avec des élèves, des profs et tout.\n👶 Seconde,\n🧒 Première,\n👨‍🦱 Terminale\n🧓 Et bac… normal."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Mais si je t'emmène ici, c'est parce que ce bâtiment a été construit en 1759 💁"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "C'est une architecture bien Française  qu'on appelle \"Régence\"."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "En deux mots : c'est un style sobre, élégant. On recherche un genre d'harmonie, de régularité."
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "😇 On pourrait appeler ça le \"style Camille\""
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "😇 On pourrait appeler ça le \"style Camille\""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "carrément 😍"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "😂😂😂"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et si tu cherches autour de toi, tu vas voir … \"le caveau du futur\""
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "CaveauFutur"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "TAVU !!! À NE SURTOUT PAS OUVRIR AVANT ? (regarde sur le caveau)"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "3790 ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "3790 ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Exactement ! 🧐"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "2200 ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "2200 ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Bien tenté mais non : 3790 🤦"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "La prochaine victoire des bleus à la Coupe du Monde ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "La prochaine victoire des bleus à la Coupe du Monde ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ramener la coupe à la maison ! Mais non ... 3790 !!!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Je peux te dire que moi j'ai… non je peux pas dire ça ici."
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "🙄 Camille : dis-moi à quoi t'as pensé !"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🙄 Camille : dis-moi à quoi t'as pensé !"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Bon ok : j'ai mis le maillot du Racing Club de Strasbourg à l'intérieur. J'avoue"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "🤷 C'était en 1995 ... j'étais jeune... on m'a demandé : \"tu veux laisser quoi aux générations futures\". J'étais pris·e au dépourvu."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Mais d'autres y ont mis des chanson de Roger Siffer (un artiste du coin) ; la convention des droits de l'homme ou une choucroute sous vide !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Hé, on a un peu dérivé de notre sujet là non ? 🙃"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Bref, j'imagine que maintenant tu vas me demander💁‍♂️ \"mais avant ce lycée, y avait quoi ici\" ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "💁‍♂️ Mais avant ce lycée, y avait quoi ici ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "💁‍♂️ Mais avant ce lycée, y avait quoi ici ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Évidemment !\nCheck ça 🤜"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "🤛"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🤛"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "En fait, en 1681, le collège des Jésuites s'installe dans des maisons qui étaient déjà ici."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "💥 Et tout a été détruit en 1759, pour construire le bâtiment que tu as sous les yeux."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Mais … on a gardé quelques traces des maisons d'avant !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "👀 Regarde, c'est ce qu'on voit sur la maquette du Musée Historique"
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "PlanRelief_Fustel"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ça s'appelait \"Zum Thiergarten\" … 🤷"
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "Zum_Thier"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "🤔 Tu penses que c'était quoi ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "💎Un hôtel de luxe"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "💎Un hôtel de luxe"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "🥨 Une boulangerie raffinée"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🥨 Une boulangerie raffinée"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "📖 Un atelier d'imprimeurs"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "📖 Un atelier d'imprimeurs"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Un atelier d'imprimeurs bien sûr amigo ! Les ateliers Mentelin : le plus vieil atelier d'imprimeurs de Strasbourg juste après Gutenberg."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Tu veux voir à quoi ressemblait l'une des toutes premières imprimantes ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "⌚OUI MONTRE"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "⌚OUI MONTRE"
+              }
+            },
+            {
+              "author": "camille",
+              "attachment": {
+                "source": "BagMedia",
+                "name": "AR_PresseGutenberg"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "On appelle ça \"une presse\"."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Le système était assez rudimentaire."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Des lettres qu'on assemblait une par une pour faire des mots et avec les mots on fait ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Des phrases ! 👶"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Des phrases ! 👶"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "YES ! Et ensuite, des pages de phrases : c'est la PREMIERE ÉTAPE ☝️"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ensuite il a fallu inventer une encre grasse comme ca, une belle galère !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Du coup, ✌️ STEP 2 : on dépose l'encre sur les lettres."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Puis, on prend une feuille de papier, hoplà !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🤟 STEP 3 : on passe ça sous \"une presse\"."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "D'où le nom de \"presse\" 🤯"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "D'où le nom de \"presse\" 🤯"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "C'est un petit gars qui s'appelle Gutenberg qui a inventé ce bijou !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "ET tout ça a démarré où ? 😼"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "📚 À Strasbourg, capitale du livre !"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "📚 À Strasbourg, capitale du livre !"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "💘 À Strasbourg, capitale de l'amour !"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "💘 À Strasbourg, capitale de l'amour !"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "👉 La réponse D : à Strasbourg ?"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "👉 La réponse D : à Strasbourg ?"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Wouaw ! 3e bon point pour toi. Tu vas bientôt devenir Jedi ⚔"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Et maintenant je mets la presse 3D dans ton sac et tu pourras l'imprimer grâce à ton imprimante 3D. La boucle est bouclée !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Et hop, on continue la visite : pense à bien mettre un pied devant l'autre 👣"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "⏩ NON ! NEXT STEP"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "⏩ NON ! NEXT STEP"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Let's go vers le Palais !"
+      },
+      "attachment": {
+        "source": "Navigation",
+        "name": "GoToChateauRohan"
+      }
+    },
+    {
+      "author": "me",
+      "localizedText": {
+        "fr": "Je suis arrivé·e"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Je parlais bien sûr du Palais Rohan 🤓"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et j'ai une petite suprise pour toi ici 😛 J'ai hâte !"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "source": "SimplyMedia",
+        "name": "Camille_Explain"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "💁‍♀️ Te voilà bel.le et bien arrivé.e au Palais. Quelle émotion !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et évidemment, qui dit Palais dit ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Dit roi 👑"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Dit roi 👑"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "C'est pas faux  😹 C'était la résidence de l'évèque mais le roi pouvait venir de temps en temps."
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Dit évêque ? ✝"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Dit évêque ? ✝"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Évêque, exactement, bien joué 😹 C'était la résidence de l'évêque de Strasbourg. Et le roi pouvait venir de temps en temps aussi."
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Dit golf GTI ? 🚗"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Dit golf GTI ? 🚗"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Non, qui dit garage dit golf GTI 😹Le palais c'était la résidence de l'évêque de Strasbourg à l'époque."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Monsieur \"Armand-Gaston-Maximilien de Rohan\", prince de Soubise 😏"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Si la porte est ouverte, tu peux même entrer dans la cour 🚪 Tu verras, c'est magnifique !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "On va pas rentrer dans tous les détails mais pour résumer : c'est une construction typiquement française."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "(🤫 ...Oui, en Alsace il y a des fois des constructions françaises 🇫🇷 et des fois allemandes 🇧🇪. Tout dépend de la période.)"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Mais là, c'est un style de construction vraiment français : \"l'hôtel entre cour et jardin\" 👑"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "L'idée c'est d'avoir :\n➡ d'un côté une cour centrale\n➡ de l'autre un espace ouvert, souvent un jardin."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ici, comme on est au bord de l'eau, on va plutôt construire une terrasse. Orientée Sud, OKLM 😎"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "TAVU CA ? je t'ai fait un petit schéma avec mes petites mains"
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "MapsPreview"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Bon, aujourd'hui, l'évèque n'y vit plus ! Et c'est là que commence mon petit jeu 😁"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "😍 Je suis chaud !"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "😍 Je suis chaud !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Alors, pour commencer :"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ça fait 100 ans, oui je dis bien 💯 ans que ce Palais Rohan abrite non pas 1️⃣, non pas 2️⃣ mais bien 3️⃣ musées !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "1️⃣ Le musée archéologique (plein d'étranges objets de la Préhistoire au Moyen Âge)."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "2️⃣ Le musée des Beaux-Arts (où on parle peinture européenne)."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "3️⃣ Le musée des Arts Décoratifs (où tu peux voir les appartements des évêques qui vivaient là au 18e siècle)."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🥸 Et si on faisait un petit test de personnalité pour savoir lequel de ces musées te correspond le mieux ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Prêt·e ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Je vais tout donner ! 👊"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Je vais tout donner ! 👊"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Q1 - Avec quel accessoire irais-tu te présenter devant le videur du Ki$$ (la boîte de nuit du coin) ? "
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "1. Mon collier de spondyle, parce qu'il dessine parfaitement les lignes de ma nuque."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "1. Mon collier de spondyle, parce qu'il dessine parfaitement les lignes de ma nuque."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "CollierSpondyle"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "2. Mon chapeau en plumes pour qu’on ne me perde pas au milieu du dancefloor."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "2. Mon chapeau en plumes pour qu’on ne me perde pas au milieu du dancefloor."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "Portrait_ImperatriceJosephine"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "3. Ma banane poilue en forme de chien histoire de mettre tout le monde d'accord."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "3. Ma banane poilue en forme de chien histoire de mettre tout le monde d'accord."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "LaBelleStrasbourgeoise"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Q2 - Imagine-toi à la place de Noé. Celui qui a fait l'arche pour les animaux. Il n'y a plus qu'une seule place pour un animal : lequel choisis-tu ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "1.La vache : jamais sans ton lait dans les chocapics."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "1.La vache : jamais sans ton lait dans les chocapics."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "PaysageAvecAnimaux"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "2.Le cerf, c'est le dieu de la forêt quand même."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "2.Le cerf, c'est le dieu de la forêt quand même."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "Stele_DieuCerfDonon"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "3. Le dindon, ca serait trop bête de perdre cette incarnation de l'élégance."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "3. Le dindon, ca serait trop bête de perdre cette incarnation de l'élégance."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "TerrineDindon"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Q3 - C’est l’heure de ton couronnement ! Une éternité que tu attendais que ton père meure pour monter sur le trône. L’heure est au choix de la couleur de ton carrosse. Tu choisis :"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "1.Le rouge-orange, esprit céramique antique de bonne facture, parce que toi tu as la passion du travail bien fait."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "1.Le rouge-orange, esprit céramique antique de bonne facture, parce que toi tu as la passion du travail bien fait."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "RougeOrange_Ceramiques"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "2.Le doré, juste pour que tout le monde comprenne bien qui tu es."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "2.Le doré, juste pour que tout le monde comprenne bien qui tu es."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "LeDore"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "3.Le rouge, pour le côté divin (vin) et humble."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "3.Le rouge, pour le côté divin (vin) et humble."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "LeRouge"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Q4 - Ton niveau en création artistique, tu le situes où ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "1. À peine capable de créer un objet dont toi seul te serviras."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "1. À peine capable de créer un objet dont toi seul te serviras."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "Amphore_Dattes"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "2. En capacité de représenter une scène avec une ou deux erreurs de perspective tout au plus."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "2. En capacité de représenter une scène avec une ou deux erreurs de perspective tout au plus."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "MarchePoissons"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "3. À l’aise avec les techniques de la perspective en trompe l’œil en faïence depuis l’âge de 5 ans."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "3. À l’aise avec les techniques de la perspective en trompe l’œil en faïence depuis l’âge de 5 ans."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "Faiences_TrompeOeil"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Q5 - Si tu pouvais avoir une mort illustre laquelle serait-ce ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "1.Héros de la célèbre bataille au gourdin de 645 ap. J.-C., tu succombes d’un coup violent à la tête."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "1.Héros de la célèbre bataille au gourdin de 645 ap. J.-C., tu succombes d’un coup violent à la tête."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "CraneDaschstein"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "2.Après ta victoire légendaire, tu salues ton armée sur ton cheval cabré mais tu perds l’équilibre et tombes sous les sabots de ton propre équidé."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "2.Après ta victoire légendaire, tu salues ton armée sur ton cheval cabré mais tu perds l’équilibre et tombes sous les sabots de ton propre équidé."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "LaBatailleDePontMolle"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "3.À l’achèvement de ton dernier roman, tu décides de ne plus être l’esclave de la vacuité des passions humaines et scelles toi-même ton destin."
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "3.À l’achèvement de ton dernier roman, tu décides de ne plus être l’esclave de la vacuité des passions humaines et scelles toi-même ton destin."
+                      },
+                      "attachment": {
+                        "source": "BagMedia",
+                        "name": "Vanite"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🧝 Ok c'est bon, j'ai assez d'info pour te donner ton Musée Totem ..."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🙈 Toi, tu es de la maison \"Archéologie\". Tu manges tes Kellog's du matin avec une truelle ! T'es quelqu'un de terre à terre et tu as besoin de concret : os, vases, pierres."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🙉 T'es team \"Art Décoratifs\" ! C'est ma team PRÉFÉRÉE ! Tu aimes t'imaginer en flonflons à la française, déambuler dans tes appartements en saluant tes valets. Coucou toi, ramène moi un pot de chambre."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🙊 Un seul amour pour toi \"les Beaux-Arts\". La peinture, cet art prodigieux qui fait faire boum boum à ton petit cœur. Tu fais partie de ceux qui savent ce qu'est une assomption."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🎁 Je glisse dans ton sac 5 nouveaux cadeaux : des œuvres que tu pourras retrouver dans ton Musée totem :)"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Trop bien merci ❤️"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Trop bien merci ❤️"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "⏩ Je passe le jeu"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "⏩ Je passe le jeu"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et c'est parti pour le 5e lieu de notre visite : le 5e Lieu !"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "source": "Navigation",
+        "name": "GoTo5eLieu"
+      }
+    },
+    {
+      "author": "me",
+      "localizedText": {
+        "fr": "Je suis arrivé·e"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Wouah ! Il est vraiment bien trouvé ce nom pour le 5e Lieu de la place ;)"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Tout est ok pour toi ? 😇"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Je suis prêt.e 😊"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Je suis prêt.e 😊"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "🔃 On boucle donc notre boucle en retournant au 5e Lieu."
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "Logo_5eLieu"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Au fait, je t'ai pas dit ce qu'il y avait avant ce bâtiment ?!"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Alors, avant ça il y avait un ensemble de maisons accolées."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et juste devant, un bâtiment qu'on appelait \"le marché aux cerises\" qui ressemblait à ça regarde"
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "Fronhoff_Kirschenmarckt"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Cool ! Mais c'est passé où ?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Cool ! Mais c'est passé où ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Je te remercie de poser la question !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ça a été détruit, d'abord en partie 👇"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "source": "BagMedia",
+        "name": "ConstructionEcoleSanteMilitaire"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Puis totalement en 1859/60 👇"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "On y construit alors l'académie de santé militaire ⚕⚕⚕ inaugurée en 1861."
+      },
+      "attachment": {
+        "source": "BagMedia",
+        "name": "ConstructionEcoleSanteMilitaire_2"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "C'est un lieu où l'on forme des médecins et des pharmaciens jusqu'en 1870 🧑‍⚕"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Et entre 1871 et 2022, c'est une poste 📮"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "💁 Et voilà, tu sais tout des 5 lieux de cette place du château !"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Ça t'a plu ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "💯 Lourd !!"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "💯 Lourd !!"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "😭 Ne me quitte pas Camille !"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "😭 Ne me quitte pas Camille !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "CALMOS AMIGO !\nJe te propose trois choses :  "
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "1️⃣ Tu peux t'inscrire à notre newsletter en cliquant sur le personnage secret."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Comment le trouver ? 🥺"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Comment le trouver ? 🥺"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Rien de plus simple 🥸 tu as un chatbot secret dans les conversations. Active-le !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "2️⃣ Si tu gardes TAVU dans ton tel et si j'ai des news, des actus, ou que je prépare d'autres visites, je t'écris dans notre conversation, ok ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Et 3️⃣ Tu gardes mes cadeaux dans ton sac à dos. Ouvre-les quand tu veux 😊"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Ok tout est noté ✌️"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Ok tout est noté ✌️"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "✨ Il ne me reste plus qu'à t'inviter à aller faire un tour au 5e Lieu : il y a 1000m2 de maquettes, de projections et autres espaces immersifs !"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "source": "BagMedia",
+        "name": "VueInterieur_5eLieu"
+      }
+    },
+    {
+      "author": "camille",
+      "attachment": {
+        "source": "BagMedia",
+        "name": "VueInterieur_5eLieu_2"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "L'objectif de ce lieu, c'est d'être la porte d'entrée pour comprendre la ville de Strasbourg."
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Quoi de mieux pour se dire au revoir que de t'ouvrir une dernière porte ? :)"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "Dis moi, c'est quoi ce que t'as préféré dans cette visite ?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "Le 5e Lieu, évidemment ! ❤"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Le 5e Lieu, évidemment ! ❤"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Alors là, tu me fais plaisir !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "T'y es déjà allé·e une fois dans ta vie ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Oui 🔥"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Oui 🔥"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Parfait ! Je fais passer le mot que t'as kiffé alors 😇"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "Non, mais je vais y aller 🤓"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Non, mais je vais y aller 🤓"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Super ! tu me diras ce que t'en as pensé ! :)"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Allez hop, il faut que je te laisse maintenant 😊"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Bye Bye Camille 😀"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Bye Bye Camille 😀"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "La presse de l'atelier d'imprimerie 🧡"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "La presse de l'atelier d'imprimerie 🧡"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ah oui ? L'atelier d'imprimerie, t'as aimé ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🤩 Tu sais qu'ici, à Strasbourg, on a inventé l'imprimerie ?"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🤔 Enfin, pas moi : Gutenberg, au milieu du 15e siècle (1450, comme ça)."
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ça te dirait de voir des ateliers entiers et des presses de l'époque en réalité augmentée ? 😁"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Carrément 🔥"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Carrément 🔥"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Easy : tu peux télécharger l'app QI en cliquant juste ici …"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ah mais attends, elle est pas ENCORE sortie. Je t'écris quand elle est prête, ok ? 😇"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Ok ! Bye bye Camille 😁"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Ok ! Bye bye Camille 😁"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Connaître mon musée Totem 💛"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Connaître mon musée Totem 💛"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Ah bien sûr ! Évidemment 😜"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Rappelle-moi, toi tu étais ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Je mange mes Kellog's du matin avec une truelle"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Je mange mes Kellog's du matin avec une truelle"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Oui c'est vrai 😂 ! Ton musée Totem est le musée archéologique !"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "Je suis dans ta team PRÉFÉRÉE ! Je m'imagine en flonflons à la française 🤭"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Je suis dans ta team PRÉFÉRÉE ! Je m'imagine en flonflons à la française 🤭"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Oui c'est vrai 😂 ! Ton musée Totem est le musée des Arts Décoratifs !"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "Mon musée totem est le musée des Beaux-Arts ! Je sais ce qu'est une assomption 🤭"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Mon musée totem est le musée des Beaux-Arts ! Je sais ce qu'est une assomption 🤭"
+                      }
+                    },
+                    {
+                      "author": "camille",
+                      "localizedText": {
+                        "fr": "Oui c'est vrai 😂 ! Ton musée Totem est le musée des Beaux-Arts !"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🕙 Les horaires d'ouverture des musées sont les suivants : 10h à 18h tous les jours ! (sauf le mardi, normal)."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Trop bien ! Bye bye Camille 😘"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Trop bien ! Bye bye Camille 😘"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "Les deux tableaux réunis 💚"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "Les deux tableaux réunis 💚"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "T'es un·e artiste toi aussi 🧑‍🎨"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Si tu veux aller voir\n🧟 Les Amants Trépassés 🧟 en vrai 👇"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "🕙 C'est tous les jours de 10h à 18h (sauf le mardi, logique) au Musée de l'Œuvre Notre Dame."
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Parfait ! Bye bye Camille 😘"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Parfait ! Bye bye Camille 😘"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "La cathédrale, Môman, évidemment 💙"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "La cathédrale, Môman, évidemment 💙"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Môôôôôman 😍"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Je peux te conseiller un truc ? 😏"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "Si tu n'y es jamais allé.e, il FAUT que tu montes sur les épaules de Môman : la plateforme de la cathédrale !"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "📍 L'entrée se trouve juste à côté de la maquette en bronze qu'on a vue au début de la visite :)"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Trop cool ! Bye bye Camille 🤝"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Trop cool ! Bye bye Camille 🤝"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "😘 Schmutz Amigo !*"
+      }
+    },
+    {
+      "author": "camille",
+      "localizedText": {
+        "fr": "* (= bisou mon ami·e)"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "🔚 Retour aux discussions"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🔚 Retour aux discussions"
+              }
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "⏫ Recommencer la visite"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "⏫ Recommencer la visite"
+              }
+            },
+            {
+              "author": "camille",
+              "localizedText": {
+                "fr": "T'es sûr ? 🙈 Je vais touuuuuuuuut effacer et on fera comme si on se connaissait pas ?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "👋 Sûr de sûr : on reboot"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "👋 Sûr de sûr : on reboot"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

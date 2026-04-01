@@ -1,0 +1,513 @@
+{
+  "items": [
+    {
+      "author": "tomi",
+      "localizedText": {
+        "en": "Hello everyone! \uD83D\uDC4B",
+        "fr": "Salü bisàmme (Salut à toustes) ! \uD83D\uDC4B",
+        "de": "Hallo zusammen! \uD83D\uDC4B"
+      }
+    },
+    {
+      "author": "tomi",
+      "localizedText": {
+        "fr": "Tu viens d'arriver à ta première destination :",
+        "en": "You've just arrived at your first destination:",
+        "de": "Du bist gerade an deinem ersten Ziel angekommen:"
+      }
+    },
+    {
+      "author": "tomi",
+      "localizedText": {
+        "fr": "Moi \uD83D\uDE0D",
+        "en": "Me \uD83D\uDE0D",
+        "de": "Ich \uD83D\uDE0D"
+      }
+    },
+    {
+      "author": "tomi",
+      "localizedText": {
+        "fr": "Je m'appelle Tomi ✨",
+        "en": "My name is Tomi ✨",
+        "de": "Ich heiße Tomi ✨"
+      },
+      "events": [
+        { "UnlockMedia": "Portrait_ImperatriceJosephine" },
+        { "UnlockMedia": "LeRouge" }
+      ]
+    },
+    {
+      "author": "tomi",
+      "localizedText": {
+        "fr": "Je suis le patron de TAVU, l'agence de guides virtuels",
+        "en": "I am the boss of TAVU, the virtual guide agency",
+        "de": "Ich bin der Boss von TAVU, der virtuellen Reiseleiter-Agentur"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "\uD83E\uDD14 CKOI \"TAVU\" ?",
+            "en": "\uD83E\uDD14 What's \"TAVU\"?",
+            "de": "\uD83E\uDD14 Was ist \"TAVU\"?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🤔 CKOI \"TAVU\" ?",
+                "en": "🤔 What's \"TAVU\"?",
+                "de": "🤔 Was ist \"TAVU\"?"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "En fait, c'est une agence virtuelle faite des vrais gens ... virtuels !",
+                "en": "Actually, it's a virtual agency made up of real... virtual people!",
+                "de": "Eigentlich ist es eine virtuelle Agentur, die aus echten ... virtuellen Menschen besteht!"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "J't'explique : à l'époque on était comme vous, des personnes \"physiques\"\uD83D\uDCAA, des \"être vivants\"\uD83E\uDDB5, des \"créatures faites de chair et d'os\"\uD83D\uDE42",
+                "en": "Let me explain: back in the day, we were just like you, physical people, living beings, creatures made of flesh and bone!",
+                "de": "Lass mich erklären: Damals waren wir genauso wie ihr, physische Menschen, lebende Wesen"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Bref : toi t'es un Milénial ? Moi je suis un Digital \uD83C\uDFB5",
+                "en": "So, you're a millennial? I'm a Digital \uD83C\uDFB5",
+                "de": "Also, du bist ein Millennial? Ich bin ein Digitaler \uD83C\uDFB5"
+              },
+              "targetID": "$2"
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "\uD83E\uDDD0 Ils sont où les autres guides ?",
+            "en": "\uD83E\uDDD0 Where are the other guides?",
+            "de": "\uD83E\uDDD0 Wo sind die anderen Guides?"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "\uD83E\uDDD0 Ils sont où les autres guides ?",
+                "en": "\uD83E\uDDD0 Where are the other guides?",
+                "de": "\uD83E\uDDD0 Wo sind die anderen Guides?"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Bonne question ! Je vais te les chercher.",
+                "en": "Good question! Let me find them for you.",
+                "de": "Gute Frage! Ich werde sie für dich finden."
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Attends, dis-moi juste un truc sur toi pour que je te mette en relation avec des digitaux qui te correspondent",
+                "en": "Wait, just tell me something about yourself so I can connect you with digitals who match you.",
+                "de": "Warte, sag mir einfach etwas über dich, damit ich dich mit Digitalen verbinden kann, die zu dir passen."
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "\uD83E\uDD14 Mais toi, tu préfères quoi ?",
+                "en": "\uD83E\uDD14 But you, what do you prefer?",
+                "de": "\uD83E\uDD14 Aber du, was bevorzugst du?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "\uD83E\uDD78 Les histoires cachées",
+                    "en": "\uD83E\uDD78 Hidden stories",
+                    "de": "\uD83E\uDD78 Versteckte Geschichten"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "\uD83E\uDD78 Les histoires cachées",
+                        "en": "\uD83E\uDD78 Hidden stories",
+                        "de": "\uD83E\uDD78 Versteckte Geschichten"
+                      }
+                    },
+                    {
+                      "author": "tomi",
+                      "localizedText": {
+                        "fr": "\uD83D\uDE48 Hin hinnnn je vois. T'aimes les petits secrets ! hin hinnnnn",
+                        "en": "\uD83D\uDE48 Hin hinnnn I see. You like little secrets! hin hinnnnn",
+                        "de": "\uD83D\uDE48 Hin hinnnn ich verstehe. Du magst kleine Geheimnisse"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "👁️ Les anecdotes",
+                    "en": "👁️ Anecdotes",
+                    "de": "👁️ Anekdoten"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "👁️ Les anecdotes",
+                        "en": "👁️ Anecdotes",
+                        "de": "👁️ Anekdoten"
+                      }
+                    },
+                    {
+                      "author": "tomi",
+                      "localizedText": {
+                        "fr": "On aime tous·tes les ragots ! Petite commère \uD83D\uDE48",
+                        "en": "We all love gossip! Little gossip \uD83D\uDE48",
+                        "de": "Wir alle lieben Klatsch und Tratsch! Kleine Tratschtante \uD83D\uDE48"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "\uD83D\uDCB0 Les bons plans",
+                    "en": "\uD83D\uDCB0 Good deals",
+                    "de": "\uD83D\uDCB0 Gute Angebote"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "\uD83D\uDCB0 Les bons plans",
+                        "en": "\uD83D\uDCB0 Good deals",
+                        "de": "\uD83D\uDCB0 Gute Angebote"
+                      }
+                    },
+                    {
+                      "author": "tomi",
+                      "localizedText": {
+                        "fr": "\uD83D\uDC4A Direct·e et franc·he, j'aime ça",
+                        "en": "\uD83D\uDC4A Direct and frank, I like that",
+                        "de": "\uD83D\uDC4A Direkt und offen, das gefällt mir"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "author": "tomi",
+      "localizedText": {
+        "fr": "Ok c'est noté ! 😏",
+        "en": "Ok noted! 😏",
+        "de": "Ok notiert! 😏"
+      }
+    },
+    {
+      "ID": "$2",
+      "author": "tomi",
+      "localizedText": {
+        "fr": "Assez parlé de toi, parlons de \"nous\" !",
+        "en": "Enough about you, let's talk about \"us\"!",
+        "de": "Genug über dich geredet, lass uns über \"uns\" sprechen!"
+      }
+    },
+    {
+      "author": "tomi",
+      "localizedText": {
+        "fr": "Déjà, on se dit \"TU\" entre nous, d'accord ?",
+        "en": "First of all, we address each other as \"TU\", okay?",
+        "de": "Zunächst einmal sprechen wir uns mit \"TU\" an, okay?"
+      },
+      "options": [
+        {
+          "localizedText": {
+            "fr": "👍 Évidemment d'accord ",
+            "en": "👍 Of course, agreed",
+            "de": "👍 Natürlich, vereinbart"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "👍 Évidemment d'accord ",
+                "en": "👍 Of course, agreed",
+                "de": "👍 Natürlich, vereinbart"
+              }
+            },
+            {
+              "ID": "$1",
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Parfait ! Le \"TU\" pour tous·tes comme à la Révolution ✊",
+                "en": "Perfect! Let's use \"TU\" for everyone like in the Revolution ✊",
+                "de": "Perfekt! Lassen Sie uns wie in der Revolution \"TU\" für alle verwenden ✊"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Parce que oui 📖",
+                "en": "Because yes 📖",
+                "de": "Weil ja 📖"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Lors de la Révolution française, on a failli supprimer le droit de dire \"VOUS\".",
+                "en": "During the French Revolution, they almost abolished the use of \"VOUS\".",
+                "de": "Während der Französischen Revolution wurde fast die Verwendung von \"VOUS\" abgeschafft."
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Enfin bon, c'est une autre histoire... Passons 😌",
+                "en": "Anyway, that's another story... Let's move on 😌",
+                "de": "Wie auch immer, das ist eine andere Geschichte... Lassen Sie uns weitermachen 😌"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Dernière chose pour que les réglages soient ok ...\uD83D\uDD27",
+                "en": "Last thing to make sure the settings are ok ...\uD83D\uDD27",
+                "de": "Letzte Sache, um sicherzustellen, dass die Einstellungen in Ordnung sind ...\uD83D\uDD27"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "\uD83D\uDCCD tu peux me laisser l'accès à ta position ? Ça va me permettre de te personnaliser tes parcours.",
+                "en": "\uD83D\uDCCD Can you give me access to your location? It will allow me to personalize your routes.",
+                "de": "\uD83D\uDCCD Kannst du mir Zugang zu deinem Standort geben? Dadurch kann ich deine Routen personalisieren."
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "\uD83D\uDC4C Super ! Tout est bon pour moi du coup. Tu passes le bonjour à l'équipe ?",
+                "en": "\uD83D\uDC4C Great! Everything's good for me now. Can you say hello to the team?",
+                "de": "\uD83D\uDC4C Super! Für mich ist jetzt alles in Ordnung. Kannst du dem Team Hallo sagen?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "Ça roule \uD83D\uDD96 à plus !",
+                    "en": "Sounds good \uD83D\uDD96 see you later!",
+                    "de": "Klingt gut \uD83D\uDD96 bis später!"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "Ça roule \uD83D\uDD96 à plus !",
+                        "en": "Sounds good \uD83D\uDD96 see you later!",
+                        "de": "Klingt gut \uD83D\uDD96 bis später!"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "localizedText": {
+            "fr": "🖐️ Non c'est mort !",
+            "en": "🖐️ No way!",
+            "de": "🖐️ Nein, das ist ausgeschlossen!"
+          },
+          "items": [
+            {
+              "author": "me",
+              "localizedText": {
+                "fr": "🖐️ Non c'est mort !",
+                "en": "🖐️ No way!",
+                "de": "🖐️ Nein, das ist ausgeschlossen!"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Steuplé !",
+                "en": "Please!",
+                "de": "Bitte!"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "🤗 Bon d'accord",
+                    "en": "🤗 Alright",
+                    "de": "🤗 In Ordnung"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "🤗 Bon d'accord",
+                        "en": "🤗 Alright",
+                        "de": "🤗 In Ordnung"
+                      },
+                      "targetID": "$1"
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "🙅 Non c'est non",
+                    "en": "🙅 No way",
+                    "de": "🙅 Auf keinen Fall"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "🙅 Non c'est non",
+                        "en": "🙅 No way",
+                        "de": "🙅 Auf keinen Fall"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "OK : dernière chance ... ok pour le tutoiement, tapez 1️⃣ / toute l'histoire du tutoiement, tapez 2️⃣ !",
+                "en": "OK: last chance ... OK to use the informal \"you\", type 1️⃣ / the whole story of using the informal \"you\", type 2️⃣!",
+                "de": "OK: letzte Chance ... OK, das informelle \"du\" zu verwenden, tippe 1️⃣ / die ganze Geschichte der Verwendung des informellen \"du\", tippe 2️⃣!"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "🙏 Pitié 1️⃣ !",
+                    "en": "🙏 Please 1️⃣!",
+                    "de": "🙏 Bitte 1️⃣!"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "🙏 Pitié 1️⃣ !",
+                        "en": "🙏 Please 1️⃣!",
+                        "de": "🙏 Bitte 1️⃣!"
+                      },
+                      "targetID": "$1"
+                    }
+                  ]
+                },
+                {
+                  "localizedText": {
+                    "fr": "📖 Let's do it : 2️⃣ !",
+                    "en": "📖 Let's do it: 2️⃣!",
+                    "de": "📖 Let's do it: 2️⃣!"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "📖 Let's do it : 2️⃣ !",
+                        "en": "📖 Let's do it: 2️⃣!",
+                        "de": "📖 Let's do it: 2️⃣!"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "🤓 🤓 🤓",
+                "en": "🤓 🤓 🤓",
+                "de": "🤓 🤓 🤓"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "ALORS ...",
+                "en": "SO ...",
+                "de": "ALSO ..."
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "▶ Le tutoiement, c'est le fait de dire \"TU\" et le vouvoiement, c'est le \"VOUS\". Jusqu'ici on est d'accord ?",
+                "en": "▶ Tutoiement is when you say \"TU\" (informal you) and vouvoiement is when you say \"VOUS\" (formal you). Are we clear so far?",
+                "de": "▶ Tutoiement ist, wenn man \"TU\" sagt und Vouvoiement ist, wenn man \"VOUS\" sagt. Sind wir bisher einverstanden?"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "C'est une vieille histoire qui vient du Moyen-Âge 📖 !",
+                "en": "It's an old story from the Middle Ages 📖!",
+                "de": "Es ist eine alte Geschichte aus dem Mittelalter 📖!"
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "À l'époque il y avait des seigneurs 👑 donc des personnes qui avaient sous leur responsabilité d'autres personnes : des vassaux.",
+                "en": "At that time there were lords 👑, so people who had other people under their responsibility: vassals.",
+                "de": "Damals gab es Herren 👑, also Menschen, die andere Menschen unter ihrer Verantwortung hatten: Vasallen."
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Du coup, lorsqu'on s'adressait à un seigneur 👑 on disait \"VOUS\" pour \"toi et tes vassaux\".",
+                "en": "So, when addressing a lord 👑, people would say \"VOUS\" for \"you and your vassals\".",
+                "de": "Daher sagte man bei Ansprache eines Herrn 👑 \"VOUS\" für \"du und deine Vasallen\"."
+              }
+            },
+            {
+              "author": "tomi",
+              "localizedText": {
+                "fr": "Alors ? T'as des vassaux toi ?",
+                "en": "So? Do you have vassals?",
+                "de": "Also? Hast du Vasallen?"
+              },
+              "options": [
+                {
+                  "localizedText": {
+                    "fr": "😇 non !",
+                    "en": "😇 no!",
+                    "de": "😇 nein!"
+                  },
+                  "items": [
+                    {
+                      "author": "me",
+                      "localizedText": {
+                        "fr": "😇 non !",
+                        "en": "😇 no!",
+                        "de": "😇 nein!"
+                      },
+                      "targetID": "$1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

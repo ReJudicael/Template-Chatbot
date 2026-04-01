@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595b55c5406e775449ee56588b9f80df, type: 3}
+  m_Name: MapsPreview
+  m_EditorClassIdentifier: 
+  title: "Sch\xE9mas \u201Cplan entre cour et jardin\u201D"
+  preview: {fileID: 1965945046, guid: efbf169f615a96647aa5b6c08131a699, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  description: "Camille illustrant ses comp\xE9tences informatiques a produit ce
+    beau sch\xE9ma \xE0 partir d\u2019une carte extraite de Google Maps. Apr\xE8s
+    quelques ajustements r\xE9alis\xE9s sur un outil du dark net, Camille a r\xE9alis\xE9
+    ce sch\xE9ma d\u2019une clart\xE9 rare. Il permet de comprendre que le Palais
+    Rohan est construit autour d\u2019une cour d\u2019un c\xF4t\xE9 et d\u2019un
+    jardin (une terrasse en l'occurrence) de l\u2019autre. Un plan \xE0 la mode fran\xE7aise
+    typique du 18e si\xE8cle.\r\n\r\nL\u2019outil informatique a fait prendre conscience
+    \xE0 Camille qu\u2019apr\xE8s tout, elle poss\xE8de aussi un grand pouvoir. Comme
+    chacun le sait, un grand pouvoir implique une grande responsabilit\xE9. C\u2019est
+    son fardeau, sa vie, sa bataille. \r\n\r\nCamille, h\xE9ro\xEFne des bonnes explications.
+    \r\nVengeuse des orphelins de la connaissance. \r\nBourreau des id\xE9es re\xE7ues.
+    \r\nD\xE9fenseuse des \xE2mes \xE9duqu\xE9es. \r"

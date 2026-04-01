@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd0c5aa53a1e0e146bb63749460fe266, type: 3}
+  m_Name: ___SimplyMedias
+  m_EditorClassIdentifier: 
+  simplyMedias:
+  - {fileID: 11400000, guid: d4afdb973ecef6a43b95c956dc50c35f, type: 2}
+  - {fileID: 11400000, guid: b4c7ead201b3c5f42a26b8e4a5a2e938, type: 2}
+  - {fileID: 11400000, guid: 9ef4ba8f9958d2349baf9eca819a0801, type: 2}
+  - {fileID: 11400000, guid: 342f9aebc3888bb42a26dad19c8a4bec, type: 2}
+  - {fileID: 11400000, guid: d59ddeb31a43011419daf5c57498dc12, type: 2}
+  - {fileID: 11400000, guid: 8f60116c956c8fb4d829cf364d89aed4, type: 2}
+  - {fileID: 11400000, guid: 4ec2763a59605de4fbb2a096b27f143b, type: 2}
+  - {fileID: 11400000, guid: 1dd7808dbaf721f48a9a001a04865c88, type: 2}

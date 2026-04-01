@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595b55c5406e775449ee56588b9f80df, type: 3}
+  m_Name: Volutes_AndrewBell
+  m_EditorClassIdentifier: 
+  title: "Dessin d\u2019une volute par Andrew Bell"
+  preview: {fileID: -1706648668, guid: efbf169f615a96647aa5b6c08131a699, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  description: "La volute, cette forme ronde qui s'enroule, est une forme que l\u2019on
+    retrouve tr\xE8s r\xE9guli\xE8rement d\xE8s la p\xE9riode de l'antiquit\xE9 en
+    Gr\xE8ce. \xC0 la Renaissance, on r\xE9emploie ces codes graphiques tir\xE9s
+    de l'antiquit\xE9 grecque ou romaine.\n\n@Andrew Bell, Architecture: an ionic
+    volute and various types of moulding. \r"

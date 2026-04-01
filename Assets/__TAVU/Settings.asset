@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2b5059133246be479bd3678efe15b91, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: 
+  localizations:
+  - Name: "Fran\xE7ais"
+    Flag: {fileID: 21300000, guid: df5f562ffb9fa0545b98a14c57bb42a4, type: 3}
+    Locale: fr
+  - Name: English
+    Flag: {fileID: 21300000, guid: f611eb69bf8fa9a4182e0b5e1348c23d, type: 3}
+    Locale: en
+  - Name: Deutsch
+    Flag: {fileID: 21300000, guid: fcb2783372e2a8349a44da90ae3f8b9f, type: 3}
+    Locale: de
+  readingSpeeds:
+  - Name: Lent
+    TypingDelayPerCharacter: 0.1
+    IntervalTimeBetweenMessages: 2
+    AnimationAppearDuration: 2
+  - Name: Normal
+    TypingDelayPerCharacter: 0.05
+    IntervalTimeBetweenMessages: 1.5
+    AnimationAppearDuration: 1.5
+  - Name: Rapide
+    TypingDelayPerCharacter: 0.025
+    IntervalTimeBetweenMessages: 1
+    AnimationAppearDuration: 1
+  - Name: "Extr\xEAme"
+    TypingDelayPerCharacter: 0
+    IntervalTimeBetweenMessages: 0
+    AnimationAppearDuration: 0
+  supportLinks:
+  - Icon: {fileID: 21300000, guid: 341ca26c36ab8e4448d2971644e6aca3, type: 3}
+    Name: contact@atelier-pandore.fr
+    Link: mailto:contact@atelier-pandore.fr
+  - Icon: {fileID: 21300000, guid: eaaccc545203c0240b449d26982b37d9, type: 3}
+    Name: www.ta-vu.app
+    Link: https://www.ta-vu.app/
+  secretCodes:
+  - Code: RESET
+    Event: {fileID: 11400000, guid: d1b87666d9797f944afaa827c20f724b, type: 2}
+  - Code: UNLOCK
+    Event: {fileID: 11400000, guid: e636755a81d1175409fde762765907bc, type: 2}
+  - Code: FORCEAR
+    Event: {fileID: 11400000, guid: e0ee27676c5bf1644a5fe667cd0fb7d0, type: 2}
+  - Code: FORCE3D
+    Event: {fileID: 11400000, guid: 5070aa9a6d5d6274ea5a325ad1d0b6bc, type: 2}
+  defaultReadingSpeedIndex: 1

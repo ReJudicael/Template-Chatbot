@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595b55c5406e775449ee56588b9f80df, type: 3}
+  m_Name: Affiche_AC_Unity
+  m_EditorClassIdentifier: 
+  title: Affiche d'Assassin's Creed Unity
+  preview: {fileID: 849249702, guid: efbf169f615a96647aa5b6c08131a699, type: 3}
+  gifData: {fileID: 0}
+  FitInParent: 0
+  description: "Jeu d'action-aventure en monde ouvert, Assassin's Creed Unity vous
+    place dans la peau d'Arno Victor Dorian \xE0 l'\xE9poque de la R\xE9volution
+    fran\xE7aise. Jeune assassin \xE9voluant dans le Paris de 1789, le joueur doit
+    faire face \xE0 la corruption qui s'est r\xE9pandue en France. Cet opus innove
+    sur plusieurs points \xE0 commencer par l'absence de temps de chargement lorsque
+    vous entrez dans certains b\xE2timents, ainsi que la mod\xE9lisation \xE0 l'\xE9chelle
+    r\xE9elle de plusieurs monuments embl\xE9matiques de la capitale.\r\n\n@Ubisoft"

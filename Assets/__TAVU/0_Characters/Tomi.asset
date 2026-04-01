@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bb303a9d373003499138c39491bcea8, type: 3}
+  m_Name: Tomi
+  m_EditorClassIdentifier: 
+  nameCode: tomi
+  displayName: Tomi
+  avatar: {fileID: -1914176037, guid: 65fb9fe02a6405544beed0abea8c21e9, type: 3}
+  chatMessageMediaPrefab: {fileID: 7519333056130496434, guid: d9ffcd4693cf78a47a119a841cfd9c3d,
+    type: 3}
+  chatMessageTextPrefab: {fileID: 4435803568366824925, guid: 0845abb691332b9409c9c54d47214711,
+    type: 3}
+  chatMessageTypingPrefab: {fileID: 3325957656040470067, guid: 30592a59e85ec56418fb6c976b7efe4b,
+    type: 3}

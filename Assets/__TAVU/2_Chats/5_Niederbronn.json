@@ -1,0 +1,40 @@
+{
+    "items": [
+        {
+            "author": "j1",
+            "localizedText": {
+                "fr": "AVE ! Mon nom est Janus, dieu des sources..."
+            }
+        },
+        {
+            "author": "j2",
+            "localizedText": {
+                "fr": "Ah non, Janus c’est moi !"
+            }
+        },
+        {
+            "author": "j1",
+            "localizedText": {
+                "fr": "Oui enfin... bon... disons que nous sommes Janus."
+            }
+        },
+        {
+            "author": "j1",
+            "localizedText": {
+                "fr": "Les vestiges que tu as devant toi, sont ceux du bâtiment des thermes antiques de Niederbronn-les-Bains."
+            }
+        },
+        {
+            "author": "j2",
+            "localizedText": {
+                "fr": "D’autant qu’à l’époque impériale, l’entrée était gratuite ou à un prix si bas que chacun pouvait se permettre de s’y rendre tous les jours."
+            }
+        },
+        {
+            "author": "j1",
+            "localizedText": {
+                "fr": "Oui, les thermes étaient véritablement au cœur de la cité, il faut s'imaginer ici-même, à l'époque romaine, toute une foule hétéroclite : citoyens, légionnaires, astrologues, diseurs de bonne aventure…"
+            }
+        }
+    ]
+}
