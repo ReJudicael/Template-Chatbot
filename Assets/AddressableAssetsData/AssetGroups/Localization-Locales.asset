@@ -17,14 +17,14 @@ MonoBehaviour:
     m_SerializedData: []
   m_GUID: 899257978d993a245a4b2f855d1d9be0
   m_SerializeEntries:
-  - m_GUID: 6c85594bc1d9f9d4885c3c3f86481993
-    m_Address: German (de)
+  - m_GUID: 4dbde17861553b1438667cf8aa032577
+    m_Address: English (en)
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 4dbde17861553b1438667cf8aa032577
-    m_Address: English (en)
+  - m_GUID: 6c85594bc1d9f9d4885c3c3f86481993
+    m_Address: German (de)
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale

@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: AddressableAssetSettings
   m_EditorClassIdentifier: 
   m_DefaultGroup: bf469bb677e6a754cae21167b8824164
-  m_CachedHash:
+  m_currentHash:
     serializedVersion: 2
-    Hash: 24b7df89fc7cf0db22541368cd7a19bb
+    Hash: 5b91fb69c5048494dd1aadd25045b989
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_BundleLocalCatalog: 0
@@ -44,9 +44,9 @@ MonoBehaviour:
   m_BuildAddressablesWithPlayerBuild: 0
   m_overridePlayerVersion: 
   m_GroupAssets:
+  - {fileID: 11400000, guid: c88e593e3444b30489e12566c175b63a, type: 2}
   - {fileID: 11400000, guid: 23e0457f455ebfb4599f448943a6e04f, type: 2}
   - {fileID: 11400000, guid: 58a5107a426a10f4da6e0ad62bb782fe, type: 2}
-  - {fileID: 11400000, guid: c88e593e3444b30489e12566c175b63a, type: 2}
   m_BuildSettings:
     m_CompileScriptsInVirtualMode: 0
     m_CleanupStreamingAssetsAfterBuilds: 1
@@ -58,19 +58,22 @@ MonoBehaviour:
       m_Id: 9b3ca65510c070840a576d250b7228b8
       m_ProfileName: Default
       m_Values:
-      - m_Id: d9f92bb50b81afe4eb7a7b9e24bdfbba
-        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 150e85f03888858499d358f9ce62c426
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+      - m_Id: 695b8887b7852aa4aa92c6a9e04149f8
+        m_Value: ServerData/[BuildTarget]
       - m_Id: af7586009720579499cb215c70eb962c
         m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
       - m_Id: bd20e96eda2f6c747b8dd3fdfa6ef55c
         m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
-      - m_Id: 695b8887b7852aa4aa92c6a9e04149f8
-        m_Value: ServerData/[BuildTarget]
-      - m_Id: 150e85f03888858499d358f9ce62c426
-        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+      - m_Id: d9f92bb50b81afe4eb7a7b9e24bdfbba
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
     m_ProfileEntryNames:
-    - m_Id: d9f92bb50b81afe4eb7a7b9e24bdfbba
-      m_Name: BuildTarget
+    - m_Id: 150e85f03888858499d358f9ce62c426
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: 695b8887b7852aa4aa92c6a9e04149f8
+      m_Name: Remote.BuildPath
       m_InlineUsage: 0
     - m_Id: af7586009720579499cb215c70eb962c
       m_Name: Local.BuildPath
@@ -78,11 +81,8 @@ MonoBehaviour:
     - m_Id: bd20e96eda2f6c747b8dd3fdfa6ef55c
       m_Name: Local.LoadPath
       m_InlineUsage: 0
-    - m_Id: 695b8887b7852aa4aa92c6a9e04149f8
-      m_Name: Remote.BuildPath
-      m_InlineUsage: 0
-    - m_Id: 150e85f03888858499d358f9ce62c426
-      m_Name: Remote.LoadPath
+    - m_Id: d9f92bb50b81afe4eb7a7b9e24bdfbba
+      m_Name: BuildTarget
       m_InlineUsage: 0
     m_ProfileVersion: 1
   m_LabelTable:
@@ -108,3 +108,4 @@ MonoBehaviour:
     m_Settings: {fileID: 11400000}
     m_NextInstanceId: 0
     m_RegisteredServiceTypeRefs: []
+    m_PingTimeoutInMilliseconds: 5000
